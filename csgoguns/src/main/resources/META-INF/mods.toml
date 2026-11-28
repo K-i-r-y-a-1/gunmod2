@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="[61,)"
+license="MIT"
+
+[[mods]]
+modId="csgoguns"
+version="1.0.0"
+displayName="CS:GO Guns"
+description="AWP, SCAR-20, AK-47, M4A1, Desert Eagle, USP-S"
+
+[[dependencies.csgoguns]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.11]"
+ordering="NONE"
+side="BOTH"
