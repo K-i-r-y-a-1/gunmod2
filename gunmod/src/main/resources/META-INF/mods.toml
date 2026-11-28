@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[61,)"
+license="MIT"
+
+[[mods]]
+modId="gunmod"
+version="1.0.0"
+displayName="Gun Mod"
+description='AK-47, M4A1, AWP, SCAR-20, Desert Eagle, USP-S'
